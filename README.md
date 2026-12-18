@@ -1,5 +1,9 @@
 # Cinderlantern — Three-Lane Card Duel
 
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/c/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/lihaohong37-ui/makefun-card-game/rank.svg)](https://make.fun/c/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/lihaohong37-ui/makefun-card-game/reward.svg)](https://make.fun/c/best-card-game-20261218-0000)
+
 An original card game for the make.fun "Make the best card game" bounty.
 The Lantern Keeper holds the last light of the valley: play beasts into three lanes,
 strike across them, and burn his 30 life to zero before he snuffs yours.
